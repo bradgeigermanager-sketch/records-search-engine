@@ -1,0 +1,32 @@
+version: 1
+repository: "bradgeigermanager-sketch/records-search-engine"
+title: "Records Search Engine"
+description: "A provenance-preserving search engine with versioned documents, structured metadata, typed entities and evidence-aware relationships."
+welcome: "Start with the architecture and API overview. The portal excludes runtime databases, uploaded records, logs and credential-bearing files; the source repository remains authoritative."
+start_here:
+  - "README.md"
+sections:
+  - title: "Architecture and documentation"
+    include:
+      - "docs/**"
+  - title: "Application and API source"
+    include:
+      - "app/**"
+  - title: "Schemas and validation"
+    include:
+      - "schemas/**"
+      - "tests/**"
+exclude:
+  - "data/**"
+  - "**/data/**"
+  - "uploads/**"
+  - "**/uploads/**"
+  - "logs/**"
+  - "**/*.db"
+  - "**/*.sqlite"
+  - "**/*.sqlite3"
+  - "**/.env*"
+  - "**/*secret*"
+  - "**/*credential*"
+  - "**/*token*"
+  - "**/*private*"
